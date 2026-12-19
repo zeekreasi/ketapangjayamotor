@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ketapang Jaya Motor Body Repair | Body Repair & Oven Paint Jakarta Barat sejak 1995</title>
+<meta name="description" content="Bengkel body repair, oven paint, restorasi dan coating di Krukut, Taman Sari, Jakarta Barat. Berpengalaman sejak 1995. Minta estimasi via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#100e0b; --panel:#1a1713; --panel2:#221e18; --line:#3a3224;
+  --gold:#c8a24a; --gold-hi:#ecd089; --bone:#efe8d8; --mute:#a89f8c;
+  --head:'Big Shoulders Display','Arial Narrow',Impact,sans-serif;
+  --body:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--bone);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold-hi);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:.98;letter-spacing:.005em}
+h2{font-size:clamp(2.2rem,5.5vw,3.6rem);margin-bottom:14px}
+.lead{color:var(--mute);max-width:60ch}
+section{padding:88px 0}
+
+/* tombol */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;font:600 16px var(--body);text-decoration:none;border:1.5px solid var(--gold);border-radius:3px;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(180deg,var(--gold-hi),var(--gold));color:#1a1407;border-color:transparent}
+.btn-line{background:transparent;color:var(--gold-hi)}
+.btn-line:hover{background:rgba(200,162,74,.12)}
+
+/* navbar */
+header{position:sticky;top:0;z-index:20;background:rgba(16,14,11,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font:800 1.35rem var(--head);letter-spacing:.04em;text-decoration:none;color:var(--gold-hi)}
+.nav a.small{font-size:15px;text-decoration:none;color:var(--mute);margin-left:26px}
+.nav a.small:hover{color:var(--bone)}
+.nav .btn{min-height:40px;padding:0 18px;font-size:14px;margin-left:26px}
+@media(max-width:720px){.nav a.small{display:none}.nav .btn{margin-left:0}}
+
+/* hero */
+.hero{padding:76px 0 96px;background:radial-gradient(900px 420px at 85% -10%,rgba(200,162,74,.16),transparent 70%)}
+.hero .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(3.2rem,9.5vw,7.6rem);text-transform:uppercase;position:relative;display:inline-block;overflow:hidden}
+.hero h1::after{ /* kilau clearcoat: satu kali saat halaman dibuka */
+  content:"";position:absolute;inset:0 auto 0 -40%;width:30%;
+  background:linear-gradient(100deg,transparent,rgba(255,244,210,.55),transparent);
+  transform:skewX(-18deg);animation:sheen 1.8s .5s ease-out 1 forwards;pointer-events:none}
+@keyframes sheen{to{left:130%}}
+.hero h1 em{font-style:normal;color:var(--gold-hi)}
+.hero p.sub{margin:26px 0 34px;font-size:1.15rem;color:#cfc6b2;max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.fact{border-left:2px solid var(--gold);padding-left:22px}
+.fact dt{font:800 4.6rem/1 var(--head);color:var(--gold-hi)}
+.fact dd{color:var(--mute);margin-bottom:22px}
+.fact dd:last-child{margin-bottom:0}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr;gap:40px}.fact dt{font-size:3.4rem}}
+
+/* keunggulan */
+.proof{background:var(--panel);border-block:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border:1px solid var(--line)}
+.col{padding:34px 30px;border-right:1px solid var(--line)}
+.col:last-child{border-right:0}
+.col h3{font-size:1.9rem;color:var(--gold-hi);margin-bottom:12px}
+.col p{color:var(--mute);font-size:16px}
+.paints{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.paints span{padding:5px 12px;font-size:14px;border:1px solid var(--line);border-radius:99px;background:var(--panel2)}
+.col ul{list-style:none;margin-top:12px}
+.col li{padding:9px 0;border-top:1px solid var(--line);font-size:16px}
+.col li:first-child{border-top:0}
+@media(max-width:860px){.cols{grid-template-columns:1fr}.col{border-right:0;border-bottom:1px solid var(--line)}.col:last-child{border-bottom:0}}
+
+/* galeri */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:var(--panel);border:1px solid var(--line);transition:border-color .25s}
+.card:hover{border-color:var(--gold)}
+.ph{aspect-ratio:4/3;overflow:hidden;position:relative;background:linear-gradient(135deg,#2a2419,#14110c)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.04)}
+.ph .fb{position:absolute;inset:0;display:none;place-items:center;padding:20px;text-align:center;color:var(--mute);font-size:14px}
+.ph.nofoto .fb{display:grid}
+.card div.t{padding:22px 22px 24px}
+.card h3{font-size:1.6rem;margin-bottom:8px}
+.card p{color:var(--mute);font-size:15.5px}
+.card small{display:block;margin-top:14px;color:var(--gold);font-size:13px}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+
+/* form */
+.estimasi{background:var(--panel);border-top:1px solid var(--line)}
+.est{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+form{display:grid;gap:18px}
+label{display:grid;gap:7px;font-weight:500;font-size:15px}
+input,textarea{width:100%;background:var(--bg);color:var(--bone);border:1.5px solid var(--line);border-radius:3px;padding:14px 16px;font:400 16px var(--body);transition:border-color .2s}
+input:focus,textarea:focus{border-color:var(--gold);outline:none}
+textarea{min-height:104px;resize:vertical}
+.hint{color:var(--mute);font-size:14px}
+.preview{margin-top:6px;padding:16px;background:var(--bg);border:1px dashed var(--line);border-radius:3px;color:var(--mute);font-size:14px;white-space:pre-wrap}
+.preview b{display:block;color:var(--gold);font-weight:600;margin-bottom:6px}
+@media(max-width:860px){.est{grid-template-columns:1fr;gap:32px}}
+
+/* footer */
+footer{padding:64px 0 36px;border-top:1px solid var(--line)}
+.fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+footer h3{font-size:1.4rem;color:var(--gold-hi);margin-bottom:10px}
+footer p,footer li{color:var(--mute);font-size:15.5px}
+footer ul{list-style:none}
+.disc{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);color:var(--mute);font-size:13.5px}
+@media(max-width:860px){.fgrid{grid-template-columns:1fr}}
+
+/* animasi masuk: hanya untuk heading judul section */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  .hero h1::after{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">KETAPANG JAYA</a>
+    <nav>
+      <a class="small" href="#keunggulan">Keunggulan</a>
+      <a class="small" href="#proses">Proses kerja</a>
+      <a class="small" href="#estimasi">Estimasi</a>
+      <a class="btn btn-gold" href="https://wa.me/6282111951838" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <h1>Body repair &amp; oven paint <em>sejak 1995</em></h1>
+      <p class="sub">Penyok, baret, cat pudar, sampai restorasi bodi. Ketapang Jaya Motor Body Repair mengerjakannya di ruang oven sendiri, dengan pilihan cat sesuai permintaan Anda.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="https://wa.me/6282111951838?text=Halo%20Ketapang%20Jaya%20Motor%2C%20saya%20mau%20tanya%20estimasi%20perbaikan." target="_blank" rel="noopener">Estimasi via WhatsApp</a>
+        <a class="btn btn-line" href="#proses">Lihat Proses Kerja</a>
+      </div>
+    </div>
+    <dl class="fact">
+      <dt>1995</dt><dd>Mulai melayani body repair di Jakarta Barat</dd>
+      <dt style="font-size:2.4rem">Oven paint</dt><dd>Restorasi, slip poles, dan nano ceramic coating</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="proof" id="keunggulan">
+  <div class="wrap">
+    <h2 class="rv">Dikerjakan dengan alat dan cat yang jelas</h2>
+    <p class="lead rv">Hasil cat yang rata dimulai dari ruang oven yang bersih dan bahan yang tepat. Ini yang kami siapkan di workshop.</p>
+    <div class="cols">
+      <div class="col">
+        <h3>Sistem oven</h3>
+        <p>Pengeringan cat memakai oven dengan compressor hydro fan dan sirkulasi udara multi-filter, supaya debu tidak menempel saat cat mengering.</p>
+      </div>
+      <div class="col">
+        <h3>Pilihan cat</h3>
+        <p>Merek cat bisa dipilih sesuai permintaan.</p>
+        <div class="paints"><span>DuPont</span><span>Sikkens</span><span>Spies Hecker</span><span>Sherwin Williams</span><span>Blinken</span><span>Nippon Oven</span><span>Alesco</span></div>
+      </div>
+      <div class="col">
+        <h3>Finishing</h3>
+        <ul><li>Slip poles</li><li>Nano ceramic coating 9H</li><li>Restorasi bodi</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proses">
+  <div class="wrap">
+    <h2 class="rv">Proses kerja di workshop</h2>
+    <p class="lead rv">Tiga tahap dari dokumentasi pengerjaan di bengkel kami.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="ph"><img src="snapgram.io_190374822787.jpg" alt="Masking dan persiapan pengecatan bodi mobil di ruang oven" loading="lazy" onerror="this.parentNode.classList.add('nofoto');this.remove()"><div class="fb">Taruh file snapgram.io_190374822787.jpg di folder yang sama dengan index.html</div></div>
+        <div class="t"><h3>Masking dan persiapan cat</h3><p>Bagian yang tidak dicat ditutup rapi dan bodi disiapkan di ruang oven sebelum cat disemprot.</p><small>Foto dokumentasi workshop</small></div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="snapgram.io_189618894343.jpg" alt="Bongkar pasang dan penyetelan komponen depan mobil" loading="lazy" onerror="this.parentNode.classList.add('nofoto');this.remove()"><div class="fb">Taruh file snapgram.io_189618894343.jpg di folder yang sama dengan index.html</div></div>
+        <div class="t"><h3>Bongkar-pasang komponen</h3><p>Komponen depan dilepas, dipasang kembali, dan disetel supaya celah antar panel kembali pas.</p><small>Foto dokumentasi workshop</small></div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="snapgram.io_187249242305.jpg" alt="Hasil finishing cat biru mengkilap di area oven" loading="lazy" onerror="this.parentNode.classList.add('nofoto');this.remove()"><div class="fb">Taruh file snapgram.io_187249242305.jpg di folder yang sama dengan index.html</div></div>
+        <div class="t"><h3>Hasil finishing cat biru</h3><p>Cat biru mengkilap setelah proses oven selesai, siap untuk tahap poles.</p><small>Foto dokumentasi workshop</small></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="estimasi" id="estimasi">
+  <div class="wrap est">
+    <div>
+      <h2 class="rv">Minta estimasi lewat WhatsApp</h2>
+      <p class="lead">Isi data singkat, lalu kami siapkan pesannya. Anda tinggal menekan kirim di WhatsApp. Biaya dan waktu pengerjaan disampaikan setelah kendaraan dicek langsung.</p>
+    </div>
+    <form id="f" novalidate>
+      <label>Nama Anda<input id="nama" autocomplete="name" placeholder="Contoh: Budi"></label>
+      <label>Tipe mobil<input id="mobil" placeholder="Contoh: Honda Jazz RS 2016"></label>
+      <label>Bagian yang lecet atau penyok<textarea id="bagian" placeholder="Contoh: pintu kanan depan penyok, bumper belakang baret"></textarea></label>
+      <label>Catatan singkat <span class="hint">(boleh dikosongkan)</span><textarea id="catatan" placeholder="Contoh: ingin cat ulang satu panel, bisa datang hari Sabtu"></textarea></label>
+      <div class="preview" aria-live="polite"><b>Pratinjau pesan</b><span id="pv"></span></div>
+      <button class="btn btn-gold" type="submit">Kirim ke WhatsApp</button>
+      <p class="hint" id="err" role="alert"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>Ketapang Jaya Motor Body Repair</h3>
+        <p>Jl. Ketapang Utara No.61 / Utara 1 No.63, Krukut, Taman Sari, Jakarta Barat</p>
+        <p style="margin-top:18px"><a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=Ketapang+Jaya+Motor+Body+Repair+Jl.+Ketapang+Utara+No.61+Krukut+Taman+Sari+Jakarta+Barat" target="_blank" rel="noopener">Rute Google Maps</a></p>
+      </div>
+      <div>
+        <h3>Jam buka</h3>
+        <ul><li>Senin sampai Jumat: 08.00 sampai 18.00</li><li>Sabtu: 08.00 sampai 17.00</li><li>Minggu: tutup</li></ul>
+      </div>
+      <div>
+        <h3>Kontak</h3>
+        <p>WhatsApp estimasi:<br><a href="https://wa.me/6282111951838" target="_blank" rel="noopener" style="color:var(--gold-hi)">0821-1195-1838</a></p>
+      </div>
+    </div>
+    <p class="disc">Konsep demo preview. Tampilan ini contoh upgrade modern dari halaman lama Ketapang Jaya Motor Body Repair dan belum menjadi situs resmi.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var NO='6282111951838';
+  var $=function(i){return document.getElementById(i)};
+  function pesan(){
+    var n=$('nama').value.trim(),m=$('mobil').value.trim(),b=$('bagian').value.trim(),c=$('catatan').value.trim();
+    var t='Halo Ketapang Jaya Motor Body Repair, saya ingin minta estimasi perbaikan.\n\n'+
+      'Nama: '+(n||'-')+'\nTipe mobil: '+(m||'-')+'\nBagian yang lecet/penyok: '+(b||'-');
+    if(c)t+='\nCatatan: '+c;
+    return t+'\n\nTerima kasih.';
+  }
+  function upd(){$('pv').textContent=pesan()}
+  ['nama','mobil','bagian','catatan'].forEach(function(i){$(i).addEventListener('input',upd)});
+  upd();
+  $('f').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!$('nama').value.trim()||!$('mobil').value.trim()||!$('bagian').value.trim()){
+      $('err').textContent='Isi nama, tipe mobil, dan bagian yang rusak dulu ya.';
+      return;
+    }
+    $('err').textContent='';
+    window.open('https://wa.me/'+NO+'?text='+encodeURIComponent(pesan()),'_blank','noopener');
+  });
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.2});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
